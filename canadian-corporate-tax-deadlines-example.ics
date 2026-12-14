@@ -1,0 +1,503 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VertAcc//CRA deadline calculator//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CRA deadlines
+BEGIN:VEVENT
+UID:payroll-1-20270115@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Payroll source deductions
+DESCRIPTION:Income tax\, CPP and EI withheld from December 2026 pay\, with 
+ the employer's share. Regular remitters pay by the 15th. Calculated at htt
+ ps://vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Payroll source deductions
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gst-0-20270131@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:GST/HST return and payment
+DESCRIPTION:Quarterly return for October to December 2026\, filed and paid 
+ one month after the period ends. Due January 31\, 2027 (Sunday)\; on time 
+ on the next business day. Calculated at https://vertacc.com/tools/cra-dead
+ line-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GST/HST return and payment
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inst-1-20270131@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Corporate tax instalment 1 of 12
+DESCRIPTION:Monthly instalment for the tax year ending December 31\, 2027. 
+ Due January 31\, 2027 (Sunday)\; on time on the next business day. Calcula
+ ted at https://vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corporate tax instalment 1 of 12
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:payroll-2-20270215@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Payroll source deductions
+DESCRIPTION:Income tax\, CPP and EI withheld from January 2027 pay\, with t
+ he employer's share. Regular remitters pay by the 15th. Calculated at http
+ s://vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Payroll source deductions
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inst-2-20270228@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Corporate tax instalment 2 of 12
+DESCRIPTION:Monthly instalment for the tax year ending December 31\, 2027. 
+ Due February 28\, 2027 (Sunday)\; on time on the next business day. Calcul
+ ated at https://vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corporate tax instalment 2 of 12
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slips-20270228@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:T4 and T5 slips and summary
+DESCRIPTION:T4 and T5 slips for 2026 to each recipient and the CRA\, by the
+  last day of February. Due February 28\, 2027 (Sunday)\; on time on the ne
+ xt business day. Calculated at https://vertacc.com/tools/cra-deadline-calc
+ ulator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T4 and T5 slips and summary
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:payroll-3-20270315@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Payroll source deductions
+DESCRIPTION:Income tax\, CPP and EI withheld from February 2027 pay\, with 
+ the employer's share. Regular remitters pay by the 15th. Calculated at htt
+ ps://vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Payroll source deductions
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:balance-20270331@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Corporate tax balance due
+DESCRIPTION:Pay any tax still owing for the year ended December 31\, 2026. 
+ Three months after year-end\, for a qualifying CCPC. Calculated at https:/
+ /vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corporate tax balance due
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inst-3-20270331@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Corporate tax instalment 3 of 12
+DESCRIPTION:Monthly instalment for the tax year ending December 31\, 2027. 
+ Calculated at https://vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corporate tax instalment 3 of 12
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:payroll-4-20270415@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Payroll source deductions
+DESCRIPTION:Income tax\, CPP and EI withheld from March 2027 pay\, with the
+  employer's share. Regular remitters pay by the 15th. Calculated at https:
+ //vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Payroll source deductions
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gst-3-20270430@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:GST/HST return and payment
+DESCRIPTION:Quarterly return for January to March 2027\, filed and paid one
+  month after the period ends. Calculated at https://vertacc.com/tools/cra-
+ deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GST/HST return and payment
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inst-4-20270430@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Corporate tax instalment 4 of 12
+DESCRIPTION:Monthly instalment for the tax year ending December 31\, 2027. 
+ Calculated at https://vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corporate tax instalment 4 of 12
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:payroll-5-20270515@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Payroll source deductions
+DESCRIPTION:Income tax\, CPP and EI withheld from April 2027 pay\, with the
+  employer's share. Regular remitters pay by the 15th. Due May 15\, 2027 (S
+ aturday)\; on time on the next business day. Calculated at https://vertacc
+ .com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Payroll source deductions
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inst-5-20270531@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Corporate tax instalment 5 of 12
+DESCRIPTION:Monthly instalment for the tax year ending December 31\, 2027. 
+ Calculated at https://vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corporate tax instalment 5 of 12
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:payroll-6-20270615@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Payroll source deductions
+DESCRIPTION:Income tax\, CPP and EI withheld from May 2027 pay\, with the e
+ mployer's share. Regular remitters pay by the 15th. Calculated at https://
+ vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Payroll source deductions
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inst-6-20270630@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Corporate tax instalment 6 of 12
+DESCRIPTION:Monthly instalment for the tax year ending December 31\, 2027. 
+ Calculated at https://vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corporate tax instalment 6 of 12
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t2-20270630@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:T2 corporate income tax return
+DESCRIPTION:File the T2 for the year ended December 31\, 2026\, six months 
+ after year-end\, even with no tax owing. Calculated at https://vertacc.com
+ /tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T2 corporate income tax return
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:payroll-7-20270715@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Payroll source deductions
+DESCRIPTION:Income tax\, CPP and EI withheld from June 2027 pay\, with the 
+ employer's share. Regular remitters pay by the 15th. Calculated at https:/
+ /vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Payroll source deductions
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gst-6-20270731@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:GST/HST return and payment
+DESCRIPTION:Quarterly return for April to June 2027\, filed and paid one mo
+ nth after the period ends. Due July 31\, 2027 (Saturday)\; on time on the 
+ next business day. Calculated at https://vertacc.com/tools/cra-deadline-ca
+ lculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GST/HST return and payment
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inst-7-20270731@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Corporate tax instalment 7 of 12
+DESCRIPTION:Monthly instalment for the tax year ending December 31\, 2027. 
+ Due July 31\, 2027 (Saturday)\; on time on the next business day. Calculat
+ ed at https://vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corporate tax instalment 7 of 12
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:payroll-8-20270815@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Payroll source deductions
+DESCRIPTION:Income tax\, CPP and EI withheld from July 2027 pay\, with the 
+ employer's share. Regular remitters pay by the 15th. Due August 15\, 2027 
+ (Sunday)\; on time on the next business day. Calculated at https://vertacc
+ .com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Payroll source deductions
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inst-8-20270831@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Corporate tax instalment 8 of 12
+DESCRIPTION:Monthly instalment for the tax year ending December 31\, 2027. 
+ Calculated at https://vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corporate tax instalment 8 of 12
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:payroll-9-20270915@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Payroll source deductions
+DESCRIPTION:Income tax\, CPP and EI withheld from August 2027 pay\, with th
+ e employer's share. Regular remitters pay by the 15th. Calculated at https
+ ://vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Payroll source deductions
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inst-9-20270930@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Corporate tax instalment 9 of 12
+DESCRIPTION:Monthly instalment for the tax year ending December 31\, 2027. 
+ Due September 30\, 2027 (the National Day for Truth and Reconciliation)\; 
+ on time on the next business day. Calculated at https://vertacc.com/tools/
+ cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corporate tax instalment 9 of 12
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:payroll-10-20271015@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Payroll source deductions
+DESCRIPTION:Income tax\, CPP and EI withheld from September 2027 pay\, with
+  the employer's share. Regular remitters pay by the 15th. Calculated at ht
+ tps://vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Payroll source deductions
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gst-9-20271031@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:GST/HST return and payment
+DESCRIPTION:Quarterly return for July to September 2027\, filed and paid on
+ e month after the period ends. Due October 31\, 2027 (Sunday)\; on time on
+  the next business day. Calculated at https://vertacc.com/tools/cra-deadli
+ ne-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GST/HST return and payment
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inst-10-20271031@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Corporate tax instalment 10 of 12
+DESCRIPTION:Monthly instalment for the tax year ending December 31\, 2027. 
+ Due October 31\, 2027 (Sunday)\; on time on the next business day. Calcula
+ ted at https://vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corporate tax instalment 10 of 12
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:payroll-11-20271115@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Payroll source deductions
+DESCRIPTION:Income tax\, CPP and EI withheld from October 2027 pay\, with t
+ he employer's share. Regular remitters pay by the 15th. Calculated at http
+ s://vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Payroll source deductions
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inst-11-20271130@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Corporate tax instalment 11 of 12
+DESCRIPTION:Monthly instalment for the tax year ending December 31\, 2027. 
+ Calculated at https://vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corporate tax instalment 11 of 12
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:payroll-12-20271215@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Payroll source deductions
+DESCRIPTION:Income tax\, CPP and EI withheld from November 2027 pay\, with 
+ the employer's share. Regular remitters pay by the 15th. Calculated at htt
+ ps://vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Payroll source deductions
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inst-12-20271231@vertacc.com
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Corporate tax instalment 12 of 12
+DESCRIPTION:Monthly instalment for the tax year ending December 31\, 2027. 
+ Calculated at https://vertacc.com/tools/cra-deadline-calculator
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Corporate tax instalment 12 of 12
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

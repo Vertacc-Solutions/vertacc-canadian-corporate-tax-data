@@ -1,0 +1,499 @@
+{
+  "source": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4088/general-index-financial-information-gifi.html",
+  "checkedOn": "December 14, 2026",
+  "note": "Official code/name pairs from CRA RC4088. Aliases are VertAcc search aids, not additional CRA terminology.",
+  "items": [
+    {
+      "code": "1001",
+      "name": "Cash",
+      "statement": "Assets",
+      "aliases": [
+        "cash on hand",
+        "bank balance",
+        "cheques",
+        "currency"
+      ]
+    },
+    {
+      "code": "1002",
+      "name": "Deposits in Canadian banks and institutions – Canadian currency",
+      "statement": "Assets",
+      "aliases": [
+        "CAD bank account",
+        "Canadian bank deposit"
+      ]
+    },
+    {
+      "code": "1003",
+      "name": "Deposits in Canadian banks and institutions – Foreign currency",
+      "statement": "Assets",
+      "aliases": [
+        "USD account",
+        "foreign bank balance",
+        "foreign currency"
+      ]
+    },
+    {
+      "code": "1060",
+      "name": "Accounts receivable",
+      "statement": "Assets",
+      "aliases": [
+        "customer owes me",
+        "unpaid invoices",
+        "trade receivables",
+        "A/R"
+      ]
+    },
+    {
+      "code": "1066",
+      "name": "Taxes receivable",
+      "statement": "Assets",
+      "aliases": [
+        "GST refund",
+        "HST refund",
+        "tax refund due",
+        "credits receivable"
+      ]
+    },
+    {
+      "code": "1181",
+      "name": "Canadian term deposits",
+      "statement": "Assets",
+      "aliases": [
+        "GIC",
+        "term deposit",
+        "guaranteed investment"
+      ]
+    },
+    {
+      "code": "1300",
+      "name": "Due from shareholder(s)/director(s)",
+      "statement": "Assets",
+      "aliases": [
+        "shareholder loan asset",
+        "owner owes company",
+        "due from owner",
+        "director advance"
+      ]
+    },
+    {
+      "code": "1301",
+      "name": "Due from individual shareholder(s)",
+      "statement": "Assets",
+      "aliases": [
+        "owner loan receivable",
+        "shareholder advance",
+        "money owner borrowed"
+      ]
+    },
+    {
+      "code": "1483",
+      "name": "Other current assets",
+      "statement": "Assets",
+      "aliases": [
+        "prepaid expense",
+        "prepaid insurance",
+        "deposit paid",
+        "other current asset"
+      ]
+    },
+    {
+      "code": "2600",
+      "name": "Bank overdraft",
+      "statement": "Liabilities",
+      "aliases": [
+        "overdrawn bank",
+        "negative bank balance",
+        "bank indebtedness"
+      ]
+    },
+    {
+      "code": "2621",
+      "name": "Trade payables",
+      "statement": "Liabilities",
+      "aliases": [
+        "accounts payable",
+        "supplier invoice",
+        "unpaid bill",
+        "A/P"
+      ]
+    },
+    {
+      "code": "2680",
+      "name": "Taxes payable",
+      "statement": "Liabilities",
+      "aliases": [
+        "GST payable",
+        "HST payable",
+        "income tax owing",
+        "sales tax payable",
+        "tax liability"
+      ]
+    },
+    {
+      "code": "2780",
+      "name": "Due to shareholder(s)/director(s)",
+      "statement": "Liabilities",
+      "aliases": [
+        "shareholder loan liability",
+        "company owes owner",
+        "owner paid expense",
+        "director loan"
+      ]
+    },
+    {
+      "code": "2781",
+      "name": "Due to individual shareholder(s)",
+      "statement": "Liabilities",
+      "aliases": [
+        "due to owner",
+        "owner paid personally",
+        "shareholder credit balance"
+      ]
+    },
+    {
+      "code": "3261",
+      "name": "Due to individual shareholder(s)",
+      "statement": "Liabilities",
+      "aliases": [
+        "long-term owner loan",
+        "shareholder loan long term",
+        "owner loan noncurrent"
+      ]
+    },
+    {
+      "code": "3500",
+      "name": "Common shares",
+      "statement": "Equity",
+      "aliases": [
+        "share capital",
+        "common stock",
+        "issued shares"
+      ]
+    },
+    {
+      "code": "3600",
+      "name": "Retained earnings/deficit",
+      "statement": "Equity",
+      "aliases": [
+        "accumulated profit",
+        "retained loss",
+        "earnings balance"
+      ]
+    },
+    {
+      "code": "3849",
+      "name": "Retained earnings/deficit – End",
+      "statement": "Equity",
+      "aliases": [
+        "closing retained earnings",
+        "ending equity",
+        "retained earnings end"
+      ]
+    },
+    {
+      "code": "8000",
+      "name": "Trade sales of goods and services",
+      "statement": "Revenue",
+      "aliases": [
+        "sales",
+        "revenue",
+        "client income",
+        "Stripe sales",
+        "Uber revenue",
+        "service income"
+      ]
+    },
+    {
+      "code": "8020",
+      "name": "Sales of goods and services to related parties",
+      "statement": "Revenue",
+      "aliases": [
+        "related company sales",
+        "related-party revenue",
+        "intercompany sales"
+      ]
+    },
+    {
+      "code": "8520",
+      "name": "Advertising and promotion",
+      "statement": "Expenses",
+      "aliases": [
+        "marketing",
+        "Google Ads",
+        "social media ads",
+        "advertising"
+      ]
+    },
+    {
+      "code": "8521",
+      "name": "Advertising",
+      "statement": "Expenses",
+      "aliases": [
+        "catalogues",
+        "media expense",
+        "publications",
+        "online ads"
+      ]
+    },
+    {
+      "code": "8523",
+      "name": "Meals and entertainment",
+      "statement": "Expenses",
+      "aliases": [
+        "meals",
+        "restaurant",
+        "client dinner",
+        "entertainment",
+        "tickets"
+      ]
+    },
+    {
+      "code": "8620",
+      "name": "Employee benefits",
+      "statement": "Expenses",
+      "aliases": [
+        "benefits",
+        "CPP employer",
+        "EI employer",
+        "employee insurance"
+      ]
+    },
+    {
+      "code": "8710",
+      "name": "Interest and bank charges",
+      "statement": "Expenses",
+      "aliases": [
+        "interest expense",
+        "finance charge",
+        "bank fee",
+        "capital lease interest"
+      ]
+    },
+    {
+      "code": "8715",
+      "name": "Bank charges",
+      "statement": "Expenses",
+      "aliases": [
+        "Stripe fees",
+        "merchant fees",
+        "payment processing",
+        "bank service charge",
+        "credit-card fees"
+      ]
+    },
+    {
+      "code": "8762",
+      "name": "Business taxes",
+      "statement": "Expenses",
+      "aliases": [
+        "business tax",
+        "municipal tax",
+        "licence tax"
+      ]
+    },
+    {
+      "code": "8810",
+      "name": "Office expenses",
+      "statement": "Expenses",
+      "aliases": [
+        "office",
+        "SaaS",
+        "software subscription",
+        "home office",
+        "office supplies",
+        "admin expense"
+      ]
+    },
+    {
+      "code": "8860",
+      "name": "Professional fees",
+      "statement": "Expenses",
+      "aliases": [
+        "professional services",
+        "consulting",
+        "engineer",
+        "surveyor"
+      ]
+    },
+    {
+      "code": "8861",
+      "name": "Legal fees",
+      "statement": "Expenses",
+      "aliases": [
+        "lawyer",
+        "legal",
+        "notary",
+        "solicitor"
+      ]
+    },
+    {
+      "code": "8862",
+      "name": "Accounting fees",
+      "statement": "Expenses",
+      "aliases": [
+        "accountant",
+        "bookkeeping",
+        "accounting fee"
+      ]
+    },
+    {
+      "code": "8863",
+      "name": "Consulting fees",
+      "statement": "Expenses",
+      "aliases": [
+        "consultant",
+        "consulting fee",
+        "advisor"
+      ]
+    },
+    {
+      "code": "8871",
+      "name": "Management and administration fees",
+      "statement": "Expenses",
+      "aliases": [
+        "management fee",
+        "administration fee",
+        "management charges"
+      ]
+    },
+    {
+      "code": "8910",
+      "name": "Rental",
+      "statement": "Expenses",
+      "aliases": [
+        "rent",
+        "office rent",
+        "parking rental",
+        "storage rental"
+      ]
+    },
+    {
+      "code": "8960",
+      "name": "Repairs and maintenance",
+      "statement": "Expenses",
+      "aliases": [
+        "repairs",
+        "maintenance",
+        "building repair",
+        "equipment repair"
+      ]
+    },
+    {
+      "code": "9010",
+      "name": "Other repairs and maintenance",
+      "statement": "Expenses",
+      "aliases": [
+        "janitorial",
+        "landscaping",
+        "yard maintenance",
+        "snow removal"
+      ]
+    },
+    {
+      "code": "9060",
+      "name": "Salaries and wages",
+      "statement": "Expenses",
+      "aliases": [
+        "payroll",
+        "salary",
+        "wages",
+        "employee pay"
+      ]
+    },
+    {
+      "code": "9110",
+      "name": "Sub-contracts",
+      "statement": "Expenses",
+      "aliases": [
+        "contractor",
+        "contract labour",
+        "freelancer",
+        "hired labour",
+        "subcontractor"
+      ]
+    },
+    {
+      "code": "9130",
+      "name": "Supplies",
+      "statement": "Expenses",
+      "aliases": [
+        "supplies",
+        "packing supplies",
+        "small tools",
+        "materials"
+      ]
+    },
+    {
+      "code": "9200",
+      "name": "Travel expenses",
+      "statement": "Expenses",
+      "aliases": [
+        "travel",
+        "hotel",
+        "airfare",
+        "accommodation"
+      ]
+    },
+    {
+      "code": "9201",
+      "name": "Meetings and conventions",
+      "statement": "Expenses",
+      "aliases": [
+        "conference",
+        "seminar",
+        "convention",
+        "meeting expense"
+      ]
+    },
+    {
+      "code": "9220",
+      "name": "Utilities",
+      "statement": "Expenses",
+      "aliases": [
+        "electricity",
+        "hydro",
+        "gas",
+        "heating",
+        "water"
+      ]
+    },
+    {
+      "code": "9225",
+      "name": "Telephone and telecommunications",
+      "statement": "Expenses",
+      "aliases": [
+        "phone",
+        "cell phone",
+        "internet",
+        "telecom",
+        "mobile plan"
+      ]
+    },
+    {
+      "code": "9270",
+      "name": "Other expenses",
+      "statement": "Expenses",
+      "aliases": [
+        "miscellaneous",
+        "other expense",
+        "uncategorized expense"
+      ]
+    },
+    {
+      "code": "9281",
+      "name": "Vehicle expenses",
+      "statement": "Expenses",
+      "aliases": [
+        "Uber",
+        "Lyft",
+        "vehicle",
+        "car",
+        "gas",
+        "fuel",
+        "tires",
+        "auto expense"
+      ]
+    }
+  ]
+}

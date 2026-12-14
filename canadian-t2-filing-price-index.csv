@@ -1,0 +1,10 @@
+provider,option,price_cad,starting_point,books,review,filing,source,checked_on
+VertAcc,Tax Center standard return,499,Bank and card statements or existing books export,Year's books built and reconciled included,Accountant every return,Filed with CRA for owner,https://vertacc.com/tax-center,2026-12-13
+FutureTax,T2 one-return licence,59.99,Completed year-end figures,Prepared by user,No accountant review listed,User transmits,https://www.futuretax.ca/t2/purchase2026.1.php,2026-12-13
+TaxTron,Corporate single licence,129.99,Completed year-end figures,Prepared by user; GIFI import supported,Software diagnostics,User transmits,https://taxtron.ca/buy-online/pc/corporate/taxtron-corporate,2026-12-13
+CloudTax,T2 Basic DIY,199,Completed year-end figures,Prepared by user,Human review not included,User prepares and submits,https://www.cloudtax.ca/t2-basic,2026-12-13
+AuraTax,One T2 return,269,Completed year-end figures or AuraTax books,Prepared by user,CRA-specification validation,User transmits,https://www.auratax.ca/t2,2026-12-13
+Cantax,T2 Pay-Per-File,503,Completed year-end figures,Prepared by user,No accountant review listed,User transmits,https://support.wolterskluwer.ca/en/t2ppf/,2026-12-13
+CloudTax,Review and File,499,Return prepared by owner,Bookkeeping cleanup not included,Expert reviews completed T2,Owner submits after review,https://www.cloudtax.ca/t2-basic,2026-12-13
+CloudTax,Done For You,From 749,Clean reconciled finalized books,Cleanup quoted separately,Prepared by tax professionals,Prepared and filed for owner,https://www.cloudtax.ca/t2-basic,2026-12-13
+INSTAccountant,T2 with year-end statements prepared,From 849,Company records,Year-end statements prepared; cleanup separate,Prepared by accounting team,T2 and annual GST/HST return listed,https://instaccountant.com/corporate-tax-return/,2026-12-13
